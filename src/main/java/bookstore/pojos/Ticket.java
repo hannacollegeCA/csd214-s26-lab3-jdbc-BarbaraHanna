@@ -25,6 +25,18 @@ public class Ticket extends Product {
         this.price = getInput(input, 0.0);
     }
 
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
     @Override
     public void edit(Scanner input) {
         System.out.println("Edit Description [" + this.description + "]:");
