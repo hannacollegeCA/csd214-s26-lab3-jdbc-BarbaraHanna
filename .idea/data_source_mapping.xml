@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f2df7925-4c51-4130-acf9-333467efb95f/console.sql" value="f2df7925-4c51-4130-acf9-333467efb95f" />
     <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f2df7925-4c51-4130-acf9-333467efb95f/console_1.sql" value="f2df7925-4c51-4130-acf9-333467efb95f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f2df7925-4c51-4130-acf9-333467efb95f/console_2.sql" value="f2df7925-4c51-4130-acf9-333467efb95f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f2df7925-4c51-4130-acf9-333467efb95f/console_3.sql" value="f2df7925-4c51-4130-acf9-333467efb95f" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f2df7925-4c51-4130-acf9-333467efb95f/console_4.sql" value="f2df7925-4c51-4130-acf9-333467efb95f" />
   </component>
 </project>
